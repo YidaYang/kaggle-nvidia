@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime outputs & model artifacts
+outputs/
+sft_output/
+sft_checkpoints/
+sft_adapter/
+submission_adapter/
+submission.zip
+*.safetensors
+*.bin
+*.pt
+*.jsonl
+predictions.csv
+debug_predictions.csv
+
+# OS
+.DS_Store
+Thumbs.db
